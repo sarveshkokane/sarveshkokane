@@ -1,32 +1,13 @@
 
 # Hi, I'm Sarvesh 👋
 
-💻 Machine Learning Engineer  
-📊 Data Science Enthusiast  
+I'm a Computer Engineering graduate with a background in Software Testing, Automation, Python, and Artificial Intelligence & Machine Learning.
 
-## 🚀 Projects
-- 🎮 PUBG Winner Prediction
-- 🌍 Earthquake Damage Prediction
-- 🩺 Diabetic Retinopathy Detection
-- 📈 Stock Market Forecasting
+I have hands-on experience with Manual Testing and Test Automation using Playwright and Pytest, along with knowledge of API testing, SQL, Linux, Git, Jira, and basic AWS services.
 
-## 🛠 Skills
-Python | DSA | Machine Learning | Flask | Pandas | Scikit-learn | Git | GitHub
+I also have an AI/ML background, with practical experience using Python, Pandas, NumPy, TensorFlow, Keras, and deep learning models such as LSTM, GRU, BiLSTM, RNN, and CNN. I worked on a Stock Market Price Prediction project involving time-series forecasting and Streamlit application integration.
+
+Currently, I'm focused on building my career in Automation Engineering while continuing to strengthen my skills in Python, AI/ML, software testing, and automation.
 
 ## 📫 Connect with me
 - GitHub: https://github.com/sarveshkokane
-
-<!--
-**sarveshkokane/sarveshkokane** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
